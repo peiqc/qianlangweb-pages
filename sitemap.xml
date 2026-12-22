@@ -91,6 +91,51 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://qianlangsemi.com/products/"/>
   </url>
   <url>
+    <loc>https://qianlangsemi.com/showcase/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://qianlangsemi.com/showcase/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://qianlangsemi.com/zh-hant/showcase/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qianlangsemi.com/en/showcase/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://qianlangsemi.com/ja/showcase/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://qianlangsemi.com/ko/showcase/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qianlangsemi.com/showcase/"/>
+  </url>
+  <url>
+    <loc>https://qianlangsemi.com/zh-hant/showcase/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://qianlangsemi.com/showcase/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://qianlangsemi.com/zh-hant/showcase/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qianlangsemi.com/en/showcase/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://qianlangsemi.com/ja/showcase/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://qianlangsemi.com/ko/showcase/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qianlangsemi.com/showcase/"/>
+  </url>
+  <url>
+    <loc>https://qianlangsemi.com/en/showcase/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://qianlangsemi.com/showcase/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://qianlangsemi.com/zh-hant/showcase/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qianlangsemi.com/en/showcase/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://qianlangsemi.com/ja/showcase/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://qianlangsemi.com/ko/showcase/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qianlangsemi.com/showcase/"/>
+  </url>
+  <url>
+    <loc>https://qianlangsemi.com/ja/showcase/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://qianlangsemi.com/showcase/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://qianlangsemi.com/zh-hant/showcase/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qianlangsemi.com/en/showcase/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://qianlangsemi.com/ja/showcase/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://qianlangsemi.com/ko/showcase/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qianlangsemi.com/showcase/"/>
+  </url>
+  <url>
+    <loc>https://qianlangsemi.com/ko/showcase/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://qianlangsemi.com/showcase/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://qianlangsemi.com/zh-hant/showcase/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qianlangsemi.com/en/showcase/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://qianlangsemi.com/ja/showcase/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://qianlangsemi.com/ko/showcase/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qianlangsemi.com/showcase/"/>
+  </url>
+  <url>
     <loc>https://qianlangsemi.com/company/</loc>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://qianlangsemi.com/company/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://qianlangsemi.com/zh-hant/company/"/>
@@ -179,51 +224,6 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://qianlangsemi.com/ja/careers/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://qianlangsemi.com/ko/careers/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://qianlangsemi.com/careers/"/>
-  </url>
-  <url>
-    <loc>https://qianlangsemi.com/contact/</loc>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://qianlangsemi.com/contact/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://qianlangsemi.com/zh-hant/contact/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://qianlangsemi.com/en/contact/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://qianlangsemi.com/ja/contact/"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://qianlangsemi.com/ko/contact/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://qianlangsemi.com/contact/"/>
-  </url>
-  <url>
-    <loc>https://qianlangsemi.com/zh-hant/contact/</loc>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://qianlangsemi.com/contact/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://qianlangsemi.com/zh-hant/contact/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://qianlangsemi.com/en/contact/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://qianlangsemi.com/ja/contact/"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://qianlangsemi.com/ko/contact/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://qianlangsemi.com/contact/"/>
-  </url>
-  <url>
-    <loc>https://qianlangsemi.com/en/contact/</loc>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://qianlangsemi.com/contact/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://qianlangsemi.com/zh-hant/contact/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://qianlangsemi.com/en/contact/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://qianlangsemi.com/ja/contact/"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://qianlangsemi.com/ko/contact/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://qianlangsemi.com/contact/"/>
-  </url>
-  <url>
-    <loc>https://qianlangsemi.com/ja/contact/</loc>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://qianlangsemi.com/contact/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://qianlangsemi.com/zh-hant/contact/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://qianlangsemi.com/en/contact/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://qianlangsemi.com/ja/contact/"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://qianlangsemi.com/ko/contact/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://qianlangsemi.com/contact/"/>
-  </url>
-  <url>
-    <loc>https://qianlangsemi.com/ko/contact/</loc>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://qianlangsemi.com/contact/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://qianlangsemi.com/zh-hant/contact/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://qianlangsemi.com/en/contact/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://qianlangsemi.com/ja/contact/"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://qianlangsemi.com/ko/contact/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://qianlangsemi.com/contact/"/>
   </url>
   <url>
     <loc>https://qianlangsemi.com/technology/</loc>
